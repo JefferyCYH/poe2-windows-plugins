@@ -1,0 +1,7 @@
+packages/*.zip filter=lfs diff=lfs merge=lfs -text
+packages/*.exe filter=lfs diff=lfs merge=lfs -text
+Install.ps1 text eol=crlf
+README.md text eol=lf
+packages.json text eol=lf
+packages/*.filter -text
+licenses/*.txt -text

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pob2",
+    "title": "Path of Building Community (PoE2)",
+    "version": "v0.24.0",
+    "file": "PathOfBuildingCommunity-PoE2-Portable.zip",
+    "bytes": 395083403,
+    "sha256": "21cc9027d50ecdbca77bf6ff317aa9fc00f4f31ad49de81c39fb970ad207857a",
+    "release": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/tag/v0.24.0",
+    "license": "licenses/pob2.txt"
+  },
+  {
+    "id": "pobt",
+    "title": "POBT",
+    "version": "v0.12.0",
+    "file": "pobt-windows-x86_64.zip",
+    "bytes": 32671483,
+    "sha256": "46daeb5897e1aa07b7d8884a3920781001688e6b19e7db71f3cd475d30ecfaa7",
+    "release": "https://github.com/huacnlee/pobt/releases/tag/v0.12.0",
+    "license": "licenses/pobt.txt"
+  },
+  {
+    "id": "ee2",
+    "title": "Exiled Exchange 2",
+    "version": "v0.16.3",
+    "file": "Exiled-Exchange-2-Setup-0.16.3.exe",
+    "bytes": 108503501,
+    "sha256": "081044f49ccab883ea5064001320fcc7a2d53cc9d44f6a2accd3c0ff3635d05c",
+    "release": "https://github.com/Kvan7/Exiled-Exchange-2/releases/tag/v0.16.3",
+    "license": "licenses/ee2.txt"
+  },
+  {
+    "id": "neversink",
+    "title": "NeverSink Semi-Strict",
+    "version": "0.10.4a",
+    "file": "NeverSink-PoE2-Semi-Strict.filter",
+    "bytes": 252688,
+    "sha256": "6892e2bf3e45fc550e1610aa7a914b7dbca213c943e8d78312ff76cc85c8a766",
+    "release": "https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2/releases/tag/0.10.4a",
+    "license": "licenses/neversink.txt"
+  }
+]
